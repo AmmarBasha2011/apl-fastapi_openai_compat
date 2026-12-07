@@ -2,7 +2,7 @@
   "name": "fastapi_openai_compat",
   "package": "fastapi-openai-compat",
   "version": "1.0.0",
-  "title": "مكتبة fastapi_openai_compat — مكتبة fastapi_openai_compat للغة APL للغة APL",
+  "title": "مكتبة fastapi_openai_compat للغة APL",
   "description": "مكتبة fastapi_openai_compat للغة APL. كلمات عربية للغة APL تلف حزمة fastapi_openai_compat.",
   "entry": "fastapi_openai_compat_funcs.py",
   "license": "PSF-2.0",
